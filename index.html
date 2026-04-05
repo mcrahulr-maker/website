@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harnan Homes - Premium Property Management in Bangalore</title>
+    <meta name="description" content="Find verified, affordable, and ready-to-move-in homes in Bangalore with Harnan Homes. Premium property management services for 1BHK, 2BHK, and furnished apartments!">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Google Fonts: Poppins for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919959623255" class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Harnan <span>Homes</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#properties">Properties</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content fade-in">
+            <div class="trust-badge">
+                <i class="fa-solid fa-star"></i> 100+ Happy Tenants
+            </div>
+            <h1>Find Your Perfect<br>Rental Home in Bangalore</h1>
+            <p>Verified homes, affordable rents, zero hassle process</p>
+            <div class="hero-buttons">
+                <a href="#properties" class="btn btn-primary">Browse Properties</a>
+                <a href="https://wa.me/919959623255" class="btn btn-secondary" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp (9959623255)
+                </a>
+            </div>
+            <p class="urgency-text mt-3"><i class="fa-solid fa-fire"></i> Limited Flats Available - Book Now!</p>
+        </div>
+    </header>
+
+    <!-- 2. About Harnan Homes -->
+    <section class="about section-padding bg-light" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text slide-up">
+                    <div class="section-title text-left">
+                        <h2>Premium Property <span class="highlight">Management</span></h2>
+                    </div>
+                    <p>At Harnan Homes, we bridge the gap between quality living and seamless property management. Built on a foundation of trust and transparency, our solutions guarantee a smooth transition for tenants and peace of mind for owners.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-shield-check"></i> Trusted property management</li>
+                        <li><i class="fa-solid fa-check-circle"></i> 100% Verified listings</li>
+                        <li><i class="fa-solid fa-bolt"></i> Quick move-in</li>
+                        <li><i class="fa-solid fa-handshake"></i> Transparent process</li>
+                    </ul>
+                </div>
+                <div class="about-image slide-up animation-delay-1">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Luxury Interior" loading="lazy" style="border-radius: 16px; box-shadow: var(--shadow-lg);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Property Listings -->
+    <section class="properties section-padding" id="properties">
+        <div class="container">
+            <div class="section-title slide-up">
+                <h2>Explore <span class="highlight">Premium Homes</span></h2>
+                <p class="subtitle">Handpicked, verified properties waiting for you.</p>
+            </div>
+            
+            <div class="filter-container slide-up">
+                <button class="btn btn-outline-dark filter-btn active" data-filter="all">All</button>
+                <button class="btn btn-outline-dark filter-btn" data-filter="1bhk">1 BHK</button>
+                <button class="btn btn-outline-dark filter-btn" data-filter="2bhk">2 BHK</button>
+            </div>
+
+            <div class="property-grid">
+                <!-- Listing 1 -->
+                <div class="property-card slide-up" data-category="1bhk">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="1BHK in Whitefield" loading="lazy">
+                        <span class="badge">Available Now</span>
+                    </div>
+                    <div class="property-content">
+                        <h3>Elegant 1BHK Apartment</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Whitefield</p>
+                        <ul class="features">
+                            <li><i class="fa-solid fa-bed"></i> 1 Bed</li>
+                            <li><i class="fa-solid fa-couch"></i> Fully Furnished</li>
+                        </ul>
+                        <div class="price-action">
+                            <div class="price">₹22,000<span>/mo</span></div>
+                            <a href="https://wa.me/919959623255?text=Hi, I am interested in the 1BHK in Whitefield." class="btn btn-sm btn-primary" target="_blank">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Listing 2 -->
+                <div class="property-card slide-up animation-delay-1" data-category="2bhk">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1de2d9d0cb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="2BHK in Marathahalli" loading="lazy">
+                        <span class="badge" style="background:var(--primary-color);">Hot Deal</span>
+                    </div>
+                    <div class="property-content">
+                        <h3>Spacious 2BHK Apartment</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Marathahalli</p>
+                        <ul class="features">
+                            <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+                            <li><i class="fa-solid fa-couch"></i> Semi-Furnished</li>
+                        </ul>
+                        <div class="price-action">
+                            <div class="price">₹32,000<span>/mo</span></div>
+                            <a href="https://wa.me/919959623255?text=Hi, I am interested in the 2BHK in Marathahalli." class="btn btn-sm btn-primary" target="_blank">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Listing 3 -->
+                <div class="property-card slide-up animation-delay-2" data-category="2bhk">
+                    <div class="property-img">
+                        <img src="https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="2BHK in Sarjapur" loading="lazy">
+                        <span class="badge">Available Now</span>
+                    </div>
+                    <div class="property-content">
+                        <h3>Premium 2BHK Suite</h3>
+                        <p class="location"><i class="fa-solid fa-location-dot"></i> Sarjapur</p>
+                        <ul class="features">
+                            <li><i class="fa-solid fa-bed"></i> 2 Beds</li>
+                            <li><i class="fa-solid fa-car"></i> Dedicated Parking</li>
+                        </ul>
+                        <div class="price-action">
+                            <div class="price">₹38,000<span>/mo</span></div>
+                            <a href="https://wa.me/919959623255?text=Hi, I am interested in the 2BHK in Sarjapur." class="btn btn-sm btn-primary" target="_blank">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Choose Us -->
+    <section class="why-us section-padding bg-light" id="why-us">
+        <div class="container text-center">
+            <div class="section-title slide-up">
+                <h2>Why <span class="highlight">Choose Us</span></h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card slide-up">
+                    <div class="icon-wrapper"><i class="fa-solid fa-check-double"></i></div>
+                    <h3>Verified Listings</h3>
+                    <p>No fake photos. 100% verified properties.</p>
+                </div>
+                <div class="feature-card slide-up animation-delay-1">
+                    <div class="icon-wrapper"><i class="fa-solid fa-sack-dollar"></i></div>
+                    <h3>Low Deposit</h3>
+                    <p>Affordable entry costs, easy on the wallet.</p>
+                </div>
+                <div class="feature-card slide-up animation-delay-2">
+                    <div class="icon-wrapper"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Fast Response</h3>
+                    <p>Immediate replies via WhatsApp.</p>
+                </div>
+                <div class="feature-card slide-up animation-delay-3">
+                    <div class="icon-wrapper"><i class="fa-solid fa-map-pin"></i></div>
+                    <h3>Prime Locations</h3>
+                    <p>Bangalore’s top IT corridors covered.</p>
+                </div>
+                <div class="feature-card slide-up animation-delay-4">
+                    <div class="icon-wrapper"><i class="fa-solid fa-face-smile-beam"></i></div>
+                    <h3>Zero Hassle</h3>
+                    <p>Smooth move-in and complete paperwork assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. How It Works -->
+    <section class="how-it-works section-padding" id="how-it-works">
+        <div class="container text-center">
+            <div class="section-title slide-up">
+                <h2>How It <span class="highlight">Works</span></h2>
+            </div>
+            <div class="steps-container">
+                <div class="step slide-up">
+                    <div class="step-num">1</div>
+                    <h3>Browse properties</h3>
+                    <p>Select your ideal home</p>
+                </div>
+                <div class="step slide-up animation-delay-1">
+                    <div class="step-num">2</div>
+                    <h3>Chat on WhatsApp</h3>
+                    <p>Query or book instantly</p>
+                </div>
+                <div class="step slide-up animation-delay-2">
+                    <div class="step-num">3</div>
+                    <h3>Schedule visit</h3>
+                    <p>Take a tour</p>
+                </div>
+                <div class="step slide-up animation-delay-3">
+                    <div class="step-num">4</div>
+                    <h3>Move in</h3>
+                    <p>Unpack and relax</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Services Section (Dual Target) -->
+    <section class="services section-padding bg-dark" id="services">
+        <div class="container">
+            <div class="section-title slide-up">
+                <h2>Our <span class="highlight" style="color: var(--gold-accent);">Services</span></h2>
+                <p class="subtitle" style="color:var(--text-light);">Tailored solutions for Tenants and Owners</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-box slide-up">
+                    <h3><i class="fa-solid fa-house-user"></i> For Tenants</h3>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> Verified, high-quality homes</li>
+                        <li><i class="fa-solid fa-check"></i> Easy, transparent booking process</li>
+                        <li><i class="fa-solid fa-check"></i> Quick move-in & ongoing support</li>
+                        <li><i class="fa-solid fa-check"></i> Zero hidden brokerage shockers</li>
+                    </ul>
+                </div>
+                <div class="service-box slide-up animation-delay-1">
+                    <h3><i class="fa-solid fa-key"></i> For Owners</h3>
+                    <ul class="service-list">
+                        <li><i class="fa-solid fa-check"></i> End-to-end tenant management</li>
+                        <li><i class="fa-solid fa-check"></i> Timely rent collection</li>
+                        <li><i class="fa-solid fa-check"></i> Deep property maintenance support</li>
+                        <li><i class="fa-solid fa-check"></i> Detailed legal paperwork handling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container bg-light" style="padding: 60px; border-radius: 16px;">
+            <div class="section-title text-center slide-up">
+                <h2>Trusted by <span class="highlight">Hundreds</span></h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card slide-up">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Very smooth process, got my flat in 2 days! The team at Harnan Homes was super helpful and responsive."</p>
+                    <div class="author">
+                        <div class="author-avatar">R</div>
+                        <div><h4>Rahul M.</h4><span>IT Professional</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card slide-up animation-delay-1">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Best rental service in Bangalore. Found an amazing 2BHK near my office at a great price."</p>
+                    <div class="author">
+                        <div class="author-avatar">S</div>
+                        <div><h4>Sneha K.</h4><span>Marketing Manager</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card slide-up animation-delay-2">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                    <p>"Hassle-free move from start to finish. I highly recommend them to anyone moving to Bangalore."</p>
+                    <div class="author">
+                        <div class="author-avatar">A</div>
+                        <div><h4>Amit P.</h4><span>Software Engineer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Gallery Section -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-title slide-up">
+                <h2>Our <span class="highlight">Gallery</span></h2>
+                <p>A glimpse into our premium managed properties.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-img slide-up"><img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Living Room"></div>
+                <div class="gallery-img slide-up animation-delay-1"><img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Bedroom"></div>
+                <div class="gallery-img slide-up animation-delay-2"><img src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Kitchen"></div>
+                <div class="gallery-img slide-up animation-delay-3"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Office Space"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Strong CTA Section -->
+    <section class="cta section-padding text-center">
+        <div class="container cta-content slide-up">
+            <h2>Looking for a home in Bangalore?</h2>
+            <p>Your search ends here. Connect with us to discover your perfect space today.</p>
+            <a href="https://wa.me/919959623255" class="btn btn-primary btn-large mt-3" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp Now
+            </a>
+        </div>
+    </section>
+
+    <!-- 10. Location Coverage -->
+    <section class="locations section-padding bg-light" id="locations">
+        <div class="container text-center">
+            <div class="section-title slide-up">
+                <h2>Prime <span class="highlight">Locations</span> We Serve</h2>
+            </div>
+            <div class="location-tags slide-up">
+                <div class="loc-tag"><i class="fa-solid fa-map-pin"></i> Whitefield</div>
+                <div class="loc-tag"><i class="fa-solid fa-map-pin"></i> Marathahalli</div>
+                <div class="loc-tag"><i class="fa-solid fa-map-pin"></i> Sarjapur</div>
+                <div class="loc-tag"><i class="fa-solid fa-map-pin"></i> Electronic City</div>
+                <div class="loc-tag"><i class="fa-solid fa-map-pin"></i> HSR Layout</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11 & 12. Contact & Owner Form -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Owner Form -->
+                <div class="contact-form slide-up">
+                    <h3 style="margin-bottom: 25px;">Property Owner? Let's Talk</h3>
+                    <form action="#" method="POST">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" placeholder="Your Phone Number" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Location</label>
+                            <input type="text" class="form-control" placeholder="Property Location (e.g., Whitefield)" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Expected Rent</label>
+                            <input type="text" class="form-control" placeholder="Expected Rent per month" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-card slide-up animation-delay-1">
+                    <h3>Contact Information</h3>
+                    <p style="margin-bottom: 30px; color: var(--border-color);">Need immediate assistance? Connect with us via WhatsApp or visit our office.</p>
+                    <ul class="contact-details">
+                        <li><i class="fa-brands fa-whatsapp"></i> +91 9959623255</li>
+                        <li><i class="fa-solid fa-envelope"></i> hello@harnanhomes.com</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Bangalore, Karnataka</li>
+                    </ul>
+                    <div style="margin-top: 40px;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15551.785089700816!2d77.698335!3d12.968996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11f35d0dfc83%3A0x30cfa512d80115f9!2sWhitefield%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1689260655483!5m2!1sen!2sin" width="100%" height="200" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+            <div class="footer-info" style="margin-bottom: 20px;">
+                <h3 style="font-family: var(--font-heading);">Harnan <span style="color: var(--accent-color);">Homes</span></h3>
+                <p style="color: var(--text-light); margin-top: 10px;">Premium Property Management & Rentals in Bangalore</p>
+                <div class="social-links" style="justify-content: center;">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Harnan Homes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
